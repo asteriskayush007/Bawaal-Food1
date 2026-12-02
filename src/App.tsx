@@ -218,7 +218,7 @@ function BawaalFoodApp() {
                     <div className="grid grid-cols-2 gap-4 lg:col-span-5">
                       <div className="editorial-card overflow-hidden rounded-2xl">
                         <img
-                          src="/images/food/gallery-dumplings.jpg"
+                          src="./images/food/gallery-dumplings.jpg"
                           alt="Bamboo steamed dumplings"
                           loading="lazy"
                           className="h-56 w-full object-cover brightness-105 transition-transform duration-700 hover:scale-108"
@@ -226,7 +226,7 @@ function BawaalFoodApp() {
                       </div>
                       <div className="editorial-card translate-y-4 overflow-hidden rounded-2xl">
                         <img
-                          src="/images/food/chinese-wings.jpg"
+                          src="./images/food/chinese-wings.jpg"
                           alt="Glazed chicken lollipops"
                           loading="lazy"
                           className="h-56 w-full object-cover brightness-105 transition-transform duration-700 hover:scale-108"

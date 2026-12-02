@@ -213,7 +213,7 @@ export function ContactSection() {
             <div className="mt-8 overflow-hidden rounded-xl border border-white/15 bg-[#070709]">
               <div className="relative h-44 w-full overflow-hidden">
                 <img
-                  src="/images/food/hero-chinese.jpg"
+                  src="./images/food/hero-chinese.jpg"
                   alt="Bawaal Food Lucknow Kitchen"
                   loading="lazy"
                   className="h-full w-full object-cover brightness-105"

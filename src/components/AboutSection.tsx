@@ -119,7 +119,7 @@ export function AboutSection() {
               <div className="h-[340px] w-full overflow-hidden sm:h-[400px]">
                 <img
                   ref={photoRef}
-                  src="/images/food/hero-roll.jpg"
+                  src="./images/food/hero-roll.jpg"
                   alt="Hand-tossed flaky kathi roll from Bawaal Food Lucknow"
                   loading="lazy"
                   className="h-full w-full object-cover brightness-105"
@@ -130,7 +130,7 @@ export function AboutSection() {
               {/* Secondary Framed Inset */}
               <div className="absolute right-4 top-4 h-24 w-24 overflow-hidden rounded-xl border border-white/25 bg-[#050505] shadow-2xl sm:h-28 sm:w-28">
                 <img
-                  src="/images/food/gallery-dumplings.jpg"
+                  src="./images/food/gallery-dumplings.jpg"
                   alt="Steaming bamboo dumplings"
                   loading="lazy"
                   className="h-full w-full object-cover brightness-105"

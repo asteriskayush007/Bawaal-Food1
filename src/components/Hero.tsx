@@ -18,10 +18,10 @@ interface HeroProps {
 }
 
 const FLOATING_CUTOUTS: Record<string, string> = {
-  rolls: '/images/food/hero-roll-blend.png',
-  momos: '/images/food/hero-momo-blend.png',
-  chinese: '/images/food/hero-chicken-blend.png',
-  noodles: '/images/food/hero-noodles-blend.png',
+  rolls: './images/food/hero-roll-blend.png',
+  momos: './images/food/hero-momo-blend.png',
+  chinese: './images/food/hero-chicken-blend.png',
+  noodles: './images/food/hero-noodles-blend.png',
 };
 
 export function Hero({
